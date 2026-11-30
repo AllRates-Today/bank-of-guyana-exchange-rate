@@ -32,23 +32,23 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Bank of Guyana — 13 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Bank of Guyana — 13 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| BBD | GYD | buy | 84.54 |
-| BZD | GYD | buy | 102.29 |
-| CAD | GYD | buy | 146.08 |
-| CAD | GYD | sell | 147.78 |
-| EUR | GYD | buy | 227.82 |
-| EUR | GYD | sell | 230.74 |
-| GBP | GYD | buy | 272.76 |
-| GBP | GYD | sell | 276.22 |
-| JMD | GYD | buy | 1.32 |
-| TTD | GYD | buy | 23.26 |
+| BBD | GYD | buy | 84.44 |
+| BZD | GYD | buy | 102.17 |
+| CAD | GYD | buy | 145.58 |
+| CAD | GYD | sell | 147.28 |
+| EUR | GYD | buy | 226.72 |
+| EUR | GYD | sell | 229.63 |
+| GBP | GYD | buy | 271.5 |
+| GBP | GYD | sell | 274.94 |
+| JMD | GYD | buy | 1.33 |
+| TTD | GYD | buy | 23.34 |
 | USD | GYD | buy | 207.98 |
 | USD | GYD | sell | 210.45 |
-| XCD | GYD | buy | 65.72 |
+| XCD | GYD | buy | 65.64 |
 
 </details>
 
